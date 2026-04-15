@@ -1,0 +1,87 @@
+# ========================================
+# Python / FastAPI Backend
+# ========================================
+# Virtual environments
+backend/venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# PyInstaller build artifacts
+backend/build/
+backend/dist/
+*.spec
+
+# Logs
+*.log
+
+# ========================================
+# Node / Vue Frontend
+# ========================================
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# ========================================
+# Tauri / Rust Desktop
+# ========================================
+frontend/src-tauri/target/
+
+# ========================================
+# Database & Data artifacts
+# ========================================
+data/*.duckdb
+*.duckdb
+
+# ========================================
+# Secrets & Environment
+# ========================================
+api_key.txt
+.env
+.env.*
+!.env.example
+
+# ========================================
+# OS & Editor
+# ========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ========================================
+# Microsoft Office temp files
+# ========================================
+~$*
+*.tmp
+
+# ========================================
+# Temporary / generated files (project specific)
+# ========================================
+# Early data exploration scripts & datasets that are not the main source
+analyze_salary.py
+job_market.csv
+job_salary_prediction_dataset.csv
+naukri_analysis.txt
+naukri_com-job_sample.csv
+temp_analysis.txt
+report_requirements.txt
+generate_report.py
+generate_ai_intro.py
+
+# Generated report documents (keep them in releases, not in source control)
+AI智能解读功能介绍.docx
+大数据可视化综合设计报告一.docx
+大数据可视化设计1报告封面及要求.doc
